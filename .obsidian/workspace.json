@@ -198,6 +198,7 @@
   },
   "active": "be4b6d3793226688",
   "lastOpenFiles": [
+    "_posts/2026-12-07-magnitude-local-inference-engine.md",
     "_posts/2026-12-07-podman-compose-systemd-autostart-sop.md",
     "_posts/2026-12-07-litellm-virtualkey-ip-guardrail-manual.md",
     "_posts/2026-12-07-litellm-ip-whitelist-guardrail-sop.md",
@@ -242,7 +243,6 @@
     "_posts/2026-11-07-github-trending-weekly.md",
     "_posts/2026-11-06-hackintosh-skill.md",
     "_posts/2026-11-06-t3code-agent-control-surface.md",
-    "_posts/2026-11-06-deskflow-keyboard-mouse-sharing.md",
-    "_posts/2026-11-03-ruflo-agent-meta-harness.md"
+    "_posts/2026-11-06-deskflow-keyboard-mouse-sharing.md"
   ]
 }
