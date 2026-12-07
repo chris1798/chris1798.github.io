@@ -23,9 +23,10 @@ tags: [litellm, guardrail, security, ip-whitelist, llm-gateway, sop]
 | 情境 | key 綁定的白名單 | 實際來源 | HTTP | 響應 |
 |---|---|---|---|---|
 | 不在名單 | `203.0.113.0/24` | 直連 `192.168.1.10` | **403** | `Access forbidden: IP 192.168.1.10 is not allowed for this Virtual Key.` |
-| 僞造 XFF 繞過 | `203.0.113.0/24` + `X-Forwarded-For: 203.0.113.5` | 直連 `192.168.1.10` | **403** | 同上，錯誤信息仍顯示真實 IP |
-| 僞造 X-Real-IP | `203.0.113.0/24` + `X-Real-IP: 203.0.113.9` | 直連 `192.168.1.10` | **403** | 同上 |
+| 偽造 XFF 繞過 | `203.0.113.0/24` + `X-Forwarded-For: 203.0.113.5` | 直連 `192.168.1.10` | **403** | 同上，錯誤訊息仍顯示真實 IP |
+| 偽造 X-Real-IP | `203.0.113.0/24` + `X-Real-IP: 203.0.113.9` | 直連 `192.168.1.10` | **403** | 同上 |
 | 在名單內 | `192.168.1.0/24` | 直連 `192.168.1.10` | **200** | 正常推理 |
+| **ALL 萬用字元** | `["ALL"]` | 任意來源 | **放行** | 任何 IP 都通過（含抽不到 IP 的情況） |
 | 未綁定 | 無 `allowed_ips` | 任意 | 不受影響 | 正常 |
 
 ---
@@ -262,6 +263,11 @@ curl -s -X POST http://<proxy>:4000/key/generate \
 curl -s -X POST http://<proxy>:4000/key/generate \
   -H "Authorization: Bearer $MASTER_KEY" -H "Content-Type: application/json" \
   -d '{"key_alias":"test-allow","metadata":{"allowed_ips":["192.168.1.0/24"]}}'
+
+# ALL 萬用字元組：任何來源都放行（case-insensitive；在抽 IP 之前判斷，抽不到 IP 也放行）
+curl -s -X POST http://<proxy>:4000/key/generate \
+  -H "Authorization: Bearer $MASTER_KEY" -H "Content-Type: application/json" \
+  -d '{"key_alias":"test-all","metadata":{"allowed_ips":["ALL"]}}'
 ```
 
 四情境執行與預期：
@@ -321,7 +327,7 @@ curl -s -X POST http://<proxy>:4000/key/delete \
 
 1. **鏡像層補丁的重建風險**：registry 與 pre_call_utils 兩處補丁在容器重建/image 升級後消失。寫入 runbook，或改用 volume 掛載 patch 後的文件；也可關注上游版本是否修復 DB-init 的 `config_file_path` 問題。
 2. **停用方式**：`UPDATE "LiteLLM_GuardrailsTable" SET status='inactive', updated_at=NOW() WHERE guardrail_name='virtual-key-ip-allowlist';`（下個 reconcile 生效）——不需要拆模塊。
-3. **給正式 key 上白名單**：`POST /key/update` 傳 `{"key": "...", "metadata": {"allowed_ips": ["..."]}}`。先用自己的網段測 D 情境再收緊，避免把自己鎖在門外。
+3. **給正式 key 上白名單**：`POST /key/update` 傳 `{"key": "...", "metadata": {"allowed_ips": ["..."]}}`。先用自己的網段測 D 情境再收緊，避免把自己鎖在門外。若該 key 需要不受 IP 限制，把 metadata 設為 `{"allowed_ips": ["ALL"]}` 即可（萬用字元，大小寫不拘）。
 4. **默認值安全**：本實作 fail-closed（抽不到 IP 就拒），若業務寧可放行也要顯式改寫，不建議。
 
 ## 結語
