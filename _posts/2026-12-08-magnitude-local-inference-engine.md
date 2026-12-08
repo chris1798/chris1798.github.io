@@ -159,7 +159,7 @@ Rust monorepo（7,251 個 tree entries）：`inference/` 是推論核心（4,500
 - 重視**隱私**（prompt／模型不出機器、下載後可離線）與**開源授權**（Apache 2.0）的用戶。
 - 已有 LM Studio／Ollama 模型庫的人：它可以就地吃既有 GGUF，不必重下載。
 
-不適合或需先評估的：需要 AMD ROCm 或低于 Ampere 的 NVIDIA 卡（走 Vulkan，支援度依 repo 文件為準）；期望官方第三方基準背書的人（vs Ollama 數字是廠方自測）；以及想在 Mac 上用 Docker 拿 GPU 加速的人（容器只能 CPU）。
+不適合或需先評估的：需要 AMD ROCm 或低於 Ampere 的 NVIDIA 卡（走 Vulkan，支援度依 repo 文件為準）；期望官方第三方基準背書的人（vs Ollama 數字是廠方自測）；以及想在 Mac 上用 Docker 拿 GPU 加速的人（容器只能 CPU）。
 
 ## 小結
 
