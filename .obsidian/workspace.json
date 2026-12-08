@@ -198,6 +198,13 @@
   },
   "active": "be4b6d3793226688",
   "lastOpenFiles": [
+    "_posts/2026-12-08-magnitude-local-inference-engine.md",
+    "assets/images/magnitude/tiering.png",
+    "assets/images/magnitude/icon.svg",
+    "assets/images/magnitude/ecosystem.png",
+    "assets/images/magnitude/bench-machines.svg",
+    "assets/images/magnitude/bench-ollama.svg",
+    "assets/images/magnitude",
     "_posts/2026-12-07-magnitude-local-inference-engine.md",
     "_posts/2026-12-07-podman-compose-systemd-autostart-sop.md",
     "_posts/2026-12-07-litellm-virtualkey-ip-guardrail-manual.md",
@@ -213,14 +220,9 @@
     "assets/images/astryx/img1.png",
     "assets/images/HermesEnabler/img1.png",
     "assets/images/HermesEnabler",
-    "assets/images/nod/img2.webp",
-    "assets/images/nod/img1.webp",
     "assets/images/nod",
-    "assets/images/alibaba/open-code-review/img2.png",
-    "assets/images/alibaba/open-code-review/img1.png",
     "assets/images/alibaba/open-code-review",
     "assets/images/alibaba",
-    "assets/images/univer/img2.png",
     "assets/images/univer",
     "assets/images/ffmpeg-skill",
     "_posts/2026-11-26-github-trending-top14.md",
@@ -231,7 +233,6 @@
     "assets/images/phasyn-studio",
     "_posts/2026-11-16-vitepress-quartz-docusaurus.md",
     "_posts/2026-11-16-stela-macos-on-pc.md",
-    "assets/images/stela",
     "_posts/2026-11-16-crucible-agent-3d-engine.md",
     "_posts/2026-11-16-github-trending-top11.md",
     "_posts/2026-11-13-three-live-analysis.md",
@@ -242,7 +243,6 @@
     "_posts/2026-11-08-img2threejs-analysis.md",
     "_posts/2026-11-07-github-trending-weekly.md",
     "_posts/2026-11-06-hackintosh-skill.md",
-    "_posts/2026-11-06-t3code-agent-control-surface.md",
-    "_posts/2026-11-06-deskflow-keyboard-mouse-sharing.md"
+    "_posts/2026-11-06-t3code-agent-control-surface.md"
   ]
 }
