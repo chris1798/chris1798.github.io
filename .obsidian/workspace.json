@@ -198,6 +198,9 @@
   },
   "active": "be4b6d3793226688",
   "lastOpenFiles": [
+    "_posts/2026-12-14-litellm-ha-architecture.md",
+    "assets/images/litellm-ha/architecture.png",
+    "assets/images/litellm-ha",
     "_posts/2026-12-08-seppia-bare-metal-inference.md",
     "assets/images/seppia/architecture.png",
     "assets/images/seppia/seppia-banner-dark.png",
@@ -210,7 +213,6 @@
     "assets/images/magnitude/tiering.png",
     "assets/images/magnitude/icon.svg",
     "assets/images/magnitude/ecosystem.png",
-    "assets/images/magnitude/bench-machines.svg",
     "assets/images/magnitude",
     "_posts/2026-12-07-magnitude-local-inference-engine.md",
     "_posts/2026-12-07-podman-compose-systemd-autostart-sop.md",
@@ -229,7 +231,6 @@
     "assets/images/ffmpeg-skill",
     "_posts/2026-11-26-github-trending-top14.md",
     "_posts/2026-11-01-gliner-litellm-guardrail.md",
-    "assets/images/oink",
     "_posts/2026-11-20-daily-stock-analysis-deep-dive.md",
     "_posts/2026-11-17-phasyn-studio-self-hosted-ai-film.md",
     "_posts/2026-11-16-vitepress-quartz-docusaurus.md",
@@ -242,7 +243,6 @@
     "_posts/2026-11-09-chrome-use-analysis.md",
     "_posts/2026-11-08-idol-image-to-3dgs-test.md",
     "_posts/2026-11-08-img2threejs-analysis.md",
-    "_posts/2026-11-07-github-trending-weekly.md",
-    "_posts/2026-11-06-hackintosh-skill.md"
+    "_posts/2026-11-07-github-trending-weekly.md"
   ]
 }
