@@ -3,6 +3,7 @@ title: 本週 GitHub 熱門專案 Top 15（2026-12-23）：Rust 工具回歸，A
 date: 2026-12-23
 description: 2026-12-23 當週 GitHub Trending 整理：Rust 編寫的現代 Windows 工作管理員 Argus 以 11,708 本週星奪冠，cinetic 用程式碼導演電影級 launch 影片、mattpocock/skills 總星近 36 萬緊追；本週 4 個 Rust 專案上榜，AI Agent 技能與外掛規範仍占大宗。星數與授權以 2026-12-23 當日 GitHub API 驗證。
 tags: [github-trending, weekly, rust, ai-agent, agent-skills, open-source]
+categories: [github-trending]
 ---
 
 本週（2026-12-17～12-23）GitHub Trending 週榜共 16 個專案上榜，我們收錄其中 **15 個**（排除 1 個成人內容聚合專案）。本週最鮮明的兩個趨勢：**Rust 工具鏈大幅回歸**（Argus、rusty-teams、horizon、anarlog 四個 Rust 專案同時上榜），以及 **AI Agent 技能與外掛規範持續是主戰場**（mattpocock/skills、agentic-awesome-skills、gemini-skills、openai/plugins 等）。以下依本週新增星數排序。
