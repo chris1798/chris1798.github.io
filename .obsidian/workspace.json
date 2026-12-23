@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026-12-23-github-trending-top15.md",
+                "file": "_posts/2026-11-30-strata-tunnel-dual-host-moe.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-23-github-trending-top15"
+              "title": "2026-11-30-strata-tunnel-dual-host-moe"
             }
           }
         ]
@@ -198,8 +198,9 @@
   },
   "active": "be4b6d3793226688",
   "lastOpenFiles": [
-    "_posts/2026-11-30-strata-tunnel-dual-host-moe.md",
     "_posts/2026-12-23-github-trending-top15.md",
+    "_posts/2026-12-23-github-trending-top15-rust.md",
+    "_posts/2026-11-30-strata-tunnel-dual-host-moe.md",
     "_posts/2026-12-14-litellm-ha-architecture.md",
     "assets/images/litellm-ha/architecture.png",
     "assets/images/litellm-ha",
@@ -242,7 +243,6 @@
     "_posts/2026-11-11-vibevoice-open-source-voice-ai.md",
     "_posts/2026-11-11-moneyprinterturbo-ai-video-generator.md",
     "_posts/2026-11-09-chrome-use-analysis.md",
-    "_posts/2026-11-08-idol-image-to-3dgs-test.md",
-    "_posts/2026-11-08-img2threejs-analysis.md"
+    "_posts/2026-11-08-idol-image-to-3dgs-test.md"
   ]
 }
